@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-10",
+  "scope": "Privremene kopije; nastavni izvori nisu menjani.",
+  "cases": [
+    {
+      "slide_id": "07-s024",
+      "file": "potpuni_sabirac.sv",
+      "design_sha256": "ffc15e25fe68a3be35d5a7d0ca629996650206b5bf66b99c3f9f16edd9d2a2be",
+      "testbench_sha256": "ecd6d6d4da1db9de6dde01c4c62bc64caadfc77ab1d54cbcaa29c0a97549e7f6",
+      "mutation": {
+        "before": "assign s = x ^ y ^ Cin;",
+        "after": "assign s = x ^ y;"
+      },
+      "result": "rejected_by_testbench",
+      "message": "FATAL: /tmp/de1-rtl-negative-8xj3et8e/src/tb_potpuni_sabirac.sv:16: Pogresan zbir za Cin=1 x=0 y=0\n       Time: 50000  Scope: tb_potpuni_sabirac.$ivl_for_loop0"
+    },
+    {
+      "slide_id": "07-s031",
+      "file": "mux_2_1.sv",
+      "design_sha256": "3f060961a64336062bb280bd02ab1394641dac7a81d311ed4c6219644a803e60",
+      "testbench_sha256": "609eaa8a4bd7e29164b259ae6e48b4de5a0aa1b2ac39d1045bea89ef70348901",
+      "mutation": {
+        "before": "if (Sel) f_b = x2;",
+        "after": "if (!Sel) f_b = x2;"
+      },
+      "result": "rejected_by_testbench",
+      "message": "FATAL: /tmp/de1-rtl-negative-esv1ajhk/src/tb_mux_2_1.sv:16: Pogresan MUX za Sel=0 x1=0 x2=1\n       Time: 20000  Scope: tb_mux_2_1.$ivl_for_loop0"
+    }
+  ]
+}

@@ -1431,6 +1431,70 @@
         "status": "provereno",
         "change": "Dodatno objašnjenje za predavača; bez uredničkog sadržaja."
       }
+    ],
+    "07-s024-rtl01": [
+      {
+        "element": "07-s024-rtl01:d01",
+        "slide": {
+          "path": "slajdovi/s024_rtl01.tex",
+          "anchor": "% element: 07-s024-rtl01:d01"
+        },
+        "notes": null,
+        "change": "Nova odobrena nastavna dopuna; izvorni slajd i originalna mapa ostaju očuvani.",
+        "status": "provereno"
+      },
+      {
+        "element": "07-s024-rtl01:d02",
+        "slide": {
+          "path": "slajdovi/s024_rtl01.tex",
+          "anchor": "% element: 07-s024-rtl01:d02"
+        },
+        "notes": null,
+        "change": "Nova odobrena nastavna dopuna; izvorni slajd i originalna mapa ostaju očuvani.",
+        "status": "provereno"
+      },
+      {
+        "element": "07-s024-rtl01:d04",
+        "slide": null,
+        "notes": {
+          "path": "beleske/s024-rtl01.tex",
+          "anchor": "% element: 07-s024-rtl01:d04"
+        },
+        "change": "Nova odobrena nastavna dopuna; izvorni slajd i originalna mapa ostaju očuvani.",
+        "status": "provereno"
+      }
+    ],
+    "07-s031-rtl01": [
+      {
+        "element": "07-s031-rtl01:d01",
+        "slide": {
+          "path": "slajdovi/s031_rtl01.tex",
+          "anchor": "% element: 07-s031-rtl01:d01"
+        },
+        "notes": null,
+        "change": "Nova odobrena nastavna dopuna; izvorni slajd i originalna mapa ostaju očuvani.",
+        "status": "provereno"
+      },
+      {
+        "element": "07-s031-rtl01:d02",
+        "slide": {
+          "path": "slajdovi/s031_rtl01.tex",
+          "anchor": "% element: 07-s031-rtl01:d02"
+        },
+        "notes": null,
+        "change": "Nova odobrena nastavna dopuna; izvorni slajd i originalna mapa ostaju očuvani.",
+        "status": "provereno"
+      },
+      {
+        "element": "07-s031-rtl01:d04",
+        "slide": null,
+        "notes": {
+          "path": "beleske/s031-rtl01.tex",
+          "anchor": "% element: 07-s031-rtl01:d04"
+        },
+        "change": "Nova odobrena nastavna dopuna; izvorni slajd i originalna mapa ostaju očuvani.",
+        "status": "provereno"
+      }
     ]
   }
 }

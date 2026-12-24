@@ -1,5 +1,5 @@
 entity ckt is
-port (A: in BIT:=1; B: in BIT; Y,Z: out BIT);
+port (A: in BIT:='1'; B: buffer BIT; Y,Z: out BIT);
 end ckt;
 architecture ckt of ckt is
 begin

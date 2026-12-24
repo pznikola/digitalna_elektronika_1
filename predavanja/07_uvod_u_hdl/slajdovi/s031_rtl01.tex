@@ -1,0 +1,24 @@
+\slajdid{07-s031-rtl01}
+\begin{frame}[label=07-s031-rtl01]{RTL: MUX 2/1 u tri zapisa}
+\setlength{\parskip}{0pt}
+\input{kodovi/primeri_sv/stil.tex}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.55\textwidth}
+% element: 07-s031-rtl01:d01
+\lstinputlisting[style=DErtl,firstnumber=1,basicstyle=\ttfamily\fontsize{9}{9.5}\selectfont]{kodovi/primeri_sv/07-s031/mux_2_1.sv}
+\end{column}
+\begin{column}{.42\textwidth}
+\fontsize{10}{12}\selectfont
+\textbf{Tri zapisa MUX 2/1}\par\vspace{2mm}
+Konkurentna dodela sa uslovnim operatorom, zatim dva procesa \texttt{always\_comb}: podrazumevana vrednost pa uslovna dodela, i potpun \texttt{if/else}.\par\vspace{2mm}
+\texttt{always\_comb} sam određuje listu osetljivosti, ali izlaz bez dodele zadržava prethodnu vrednost, kao u trećem VHDL procesu. Zato izlaz mora dobiti vrednost za svaku kombinaciju ulaza.
+\par\vspace{2mm}
+% element: 07-s031-rtl01:d02
+{\fontsize{9}{11}\selectfont
+Testbench:\par
+\href{https://github.com/pznikola/digitalna_elektronika_1/blob/main/predavanja/07_uvod_u_hdl/kodovi/primeri_sv/07-s031/tb_mux_2_1.sv}{\texttt{tb\_mux\_\allowbreak{}2\_\allowbreak{}1.sv}}\par
+Testbench bez provere:\par
+\href{https://github.com/pznikola/digitalna_elektronika_1/blob/main/predavanja/07_uvod_u_hdl/kodovi/primeri_sv/07-s031/tb_mux_2_1_bez_provere.sv}{\texttt{tb\_mux\_\allowbreak{}2\_\allowbreak{}1\_\allowbreak{}bez\_provere.sv}}\par}
+\end{column}
+\end{columns}
+\end{frame}

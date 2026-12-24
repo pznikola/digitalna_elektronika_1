@@ -310,7 +310,7 @@
       "additional_explanation_elements": [
         "07-s027:d01"
       ],
-      "proof": "Originalni ABEL prioritet i 256 kombinacija; HDLWorks Process/SignalAssignment o sekvencijalnim naredbama i signalnim dodelama. Konkretna greška GHDL oscilacije vodi se izvan beležaka.",
+      "proof": "Originalni ABEL prioritet i 256 kombinacija; HDLWorks Process/SignalAssignment o sekvencijalnim naredbama i signalnim dodelama. Od 2026-10-10 slajd prikazuje ispravljen VHDL (proces osetljiv na R, promenljive va/vb); beleške objašnjavaju razlog; dokaz GHDL 256 kombinacija u odluke.md i kodovi/provera_logike.py.",
       "teaching_text_only": true,
       "source_vs_supplement": "Poreklo po elementu u inventar.json; odredišta i promene u pokrivenost.json. Tekst beležaka se ne kopira u ovu evidenciju."
     },
@@ -350,9 +350,29 @@
       "additional_explanation_elements": [
         "07-s031:d01"
       ],
-      "proof": "HDLWorks SignalAssignment: poslednja signalna dodela za isto vreme; sva tela/listе procesa pročitana. Treći se ne predstavlja kao ekvivalentan mux pre stručne odluke.",
+      "proof": "HDLWorks SignalAssignment: poslednja signalna dodela za isto vreme; sva tela/listе procesa pročitana. Treći se ne predstavlja kao ekvivalentan mux pre stručne odluke. Dopuna 2026-10-10: treći proces objašnjen kao latch (bez dodele za Sel/='1'), u skladu sa oznakom na slajdu; alternativa sa ELSE granom navedena.",
       "teaching_text_only": true,
       "source_vs_supplement": "Poreklo po elementu u inventar.json; odredišta i promene u pokrivenost.json. Tekst beležaka se ne kopira u ovu evidenciju."
+    },
+    "07-s024-rtl01": {
+      "source": "Proverljiva nastavna dopuna uz 07-s024; odobrenje_rtl.json",
+      "notes_path": "beleske/s024-rtl01.tex",
+      "original_details_in_notes": {},
+      "original_anchors": [],
+      "supplement": "Nastavna razrada čitanja koda i rada sa pobudama.",
+      "supplement_anchor": "% element: 07-s024-rtl01:d04",
+      "status": "provereno",
+      "editorial_content_visible": false
+    },
+    "07-s031-rtl01": {
+      "source": "Proverljiva nastavna dopuna uz 07-s031; odobrenje_rtl.json",
+      "notes_path": "beleske/s031-rtl01.tex",
+      "original_details_in_notes": {},
+      "original_anchors": [],
+      "supplement": "Nastavna razrada čitanja koda i rada sa pobudama.",
+      "supplement_anchor": "% element: 07-s031-rtl01:d04",
+      "status": "provereno",
+      "editorial_content_visible": false
     }
   }
 }

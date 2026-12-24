@@ -1120,6 +1120,58 @@
           "must_remain_visible": false
         }
       ]
+    },
+    "07-s024-rtl01": {
+      "confirmed": true,
+      "elements": [
+        {
+          "id": "07-s024-rtl01:d01",
+          "description": "Potpun izvršivi SystemVerilog opis primera, sa stvarnim brojevima linija levo i nastavnim objašnjenjem desno.",
+          "source": "Korisnikov nalog 2026-10-10; nastavni SV primer uz 07-s024",
+          "origin": "dopuna",
+          "must_remain_visible": true
+        },
+        {
+          "id": "07-s024-rtl01:d02",
+          "description": "Lokacije automatskog testbench-a i studentske pobude bez provera.",
+          "source": "Korisnikov nalog 2026-10-10; nastavni SV primer uz 07-s024",
+          "origin": "dopuna",
+          "must_remain_visible": true
+        },
+        {
+          "id": "07-s024-rtl01:d04",
+          "description": "Nastavna razrada čitanja koda i rada sa pobudama.",
+          "source": "Korisnikov nalog 2026-10-10; nastavni SV primer uz 07-s024",
+          "origin": "dopuna",
+          "must_remain_visible": false
+        }
+      ]
+    },
+    "07-s031-rtl01": {
+      "confirmed": true,
+      "elements": [
+        {
+          "id": "07-s031-rtl01:d01",
+          "description": "Potpun izvršivi SystemVerilog opis primera, sa stvarnim brojevima linija levo i nastavnim objašnjenjem desno.",
+          "source": "Korisnikov nalog 2026-10-10; nastavni SV primer uz 07-s031",
+          "origin": "dopuna",
+          "must_remain_visible": true
+        },
+        {
+          "id": "07-s031-rtl01:d02",
+          "description": "Lokacije automatskog testbench-a i studentske pobude bez provera.",
+          "source": "Korisnikov nalog 2026-10-10; nastavni SV primer uz 07-s031",
+          "origin": "dopuna",
+          "must_remain_visible": true
+        },
+        {
+          "id": "07-s031-rtl01:d04",
+          "description": "Nastavna razrada čitanja koda i rada sa pobudama.",
+          "source": "Korisnikov nalog 2026-10-10; nastavni SV primer uz 07-s031",
+          "origin": "dopuna",
+          "must_remain_visible": false
+        }
+      ]
     }
   }
 }

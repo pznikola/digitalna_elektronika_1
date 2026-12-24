@@ -57,23 +57,37 @@ def main():
     a=compact('s028_dataflow_a.vhd');b=compact('s028_dataflow_b.vhd')
     def assignments(s):return sorted(re.findall(r'[BYZ]<=.*?;',s))
     assert assignments(a)==assignments(b)
-    # Primer ostaje sintaksno neispravan: BIT:=1 i dodela portu B deklarisanom IN.
-    assert 'BIT:=1' in a and 'B:inBIT' in a and 'B<=AandA;' in a
+    # Ispravka 2026-10-10: BIT literal '1' i port B kao buffer (dodeljuje se i cita).
+    assert "BIT:='1'" in a and 'B:bufferBIT' in a and 'B<=AandA;' in a
+    assert 'BIT:=1;' not in a and 'B:inBIT' not in a
+    assert a.count('BIT') == b.count('BIT')
+    # s023: obe opcione oznake SIGNAL u obrascu su zatvorene zagradama.
+    pattern=(ROOT/'s023_entity_architecture_obrazac.txt').read_text()
+    assert pattern.count('[SIGNAL]')==2 and 'SIGNAL]' not in pattern.replace('[SIGNAL]','')
+    # s031: literali BIT su '1'; treci proces nema ELSE granu (zadrzava stanje).
+    mb=compact('s031_mux_b.vhd');mc=compact('s031_mux_c.vhd')
+    assert "Sel='1'" in mb and "Sel='1'" in mc and 'Sel=1' not in mb+mc
+    assert 'ELSE' not in mc.upper()
     q,nq=1,0
     states=[]
     for r in [1,1,1,0]:
         states.append((r,q,nq));q,nq=int(not(r or nq)),int(not q)
     assert states==[(1,1,0),(1,0,0),(1,0,1),(0,0,1)]
-    # Izvorni VHDL prioritet ima delta oscilaciju. Zastavice se menjaju tek nakon procesa.
-    av,bv=0,0;trace=[]
-    for _ in range(6):
-        na,nb=0,0;va,vb=0,0
-        for i in [0,7]:
-            if av==0:na=i;va=1
-            elif bv==0:nb=i;vb=1
-        av,bv=va,vb;trace.append((na,nb,av,bv))
-    assert trace==[(7,0,1,0),(0,7,0,1)]*3
-    print('Provereno: 352 JEDEC bita prema ručnom inventaru, 4 AND vektora, 256 ABEL prioriteta, 12 MUX vektora, 8 punih sabiranja, 8 kombinacija logičke šeme, isti dataflow izrazi i 4 SR koraka. Izvorne HDL greške nisu ispravljene.')
+    # Ispravka 2026-10-10: proces osetljiv samo na R, promenljive va/vb, zastavice na kraju.
+    vh=compact('s027_prioritet.vhd')
+    assert 'process(R)' in vh and 'variableva,vb:STD_LOGIC;' in vh
+    assert "va:='0';vb:='0';" in vh and 'AVALID<=va;BVALID<=vb;' in vh
+    assert 'AVALID' not in vh.split('AVALID<=va')[0].split('begin',2)[2]
+    for bits in itertools.product([0,1],repeat=8):
+        na,nb,va,vb=0,0,0,0
+        for i in range(8):
+            if bits[i] and not va:na=i;va=1
+            elif bits[i] and not vb:nb=i;vb=1
+        active=[i for i in range(8) if bits[i]]
+        assert (va,vb)==(int(len(active)>=1),int(len(active)>=2))
+        if active:assert na==active[0]
+        if len(active)>1:assert nb==active[1]
+    print('Provereno: 352 JEDEC bita prema ručnom inventaru, 4 AND vektora, 256 ABEL prioriteta, 12 MUX vektora, 8 punih sabiranja, 8 kombinacija logičke šeme, isti dataflow izrazi, 4 SR koraka i ispravljeni HDL primeri (s023, s027, s028, s031) prema odlukama 2026-10-10.')
 
 
 if __name__=='__main__':main()

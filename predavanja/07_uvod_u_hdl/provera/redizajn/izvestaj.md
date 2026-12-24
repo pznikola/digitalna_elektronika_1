@@ -1,5 +1,9 @@
 # Izveštaj redizajna — 07 Uvod u HDL
 
+**Kontrolna tačka 2026-10-11:** korisnik je odlučio da s006 (zagrada CPLD/FPGA) i s030 (formulacija) ostanu kao u originalu; potvrde za ta dva ID-ja upisane bez izmene izvora; `check`: PROVERENO. Nema otvorenih pitanja; status `ceka_odobrenje`.
+
+**Kontrolna tačka 2026-10-10 (prolaz po korisnikovom nalogu):** tekst svih 31 slajda upoređen sa originalom; po ovlašćenju primenjeno pet stručnih ispravki (s006 EEPROM, s023, s027, s028, s031); dodata dva RTL slajda (s024, s031). Sada 33 slajda / 33 A4 strane; 8/8 simulacija, `check-sv`, `notes`, `review` prolaze bez overfull upozorenja; `check`: NEZAVRŠENO samo za otvoreni deo pitanja 1 (s006 CPLD/FPGA) i pitanje 5 (s030). Sedam pogođenih parova stvarno pregledano; 26 ostalih identično arhivi ([dokaz](poredjenje_dorade_2026-10-10.json), [A4](poredjenje_a4_2026-10-10.json)). Status `u_radu`; spisak izmena u [IZMENE_2026-10-10.md](../../../IZMENE_2026-10-10.md).
+
 ## Status i obuhvat
 
 Kontrolna tačka: **2026-10-03**, status **`u_radu`**. Izgled i nastavni tekst beležaka obrađeni su za svih **31 slajdova**. Originalni PDF, svih 31 izdvojenih originalnih slajdova, početni LaTeX prikaz, novi slajdovi i 31 A4 prikaz beležaka pojedinačno su pregledani. **Šest grupa izvornih stručnih pitanja ostaje otvoreno**; konačno prihvatanje predavanja još nije moguće po odeljku 10.3 plana.

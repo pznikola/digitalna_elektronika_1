@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-10",
+  "timezone": "Europe/Belgrade",
+  "lecture": "07",
+  "action": "add_rtl_examples",
+  "source_ids": [
+    "07-s024",
+    "07-s031"
+  ],
+  "user_message": "Pogledaj folder predavanja/ U njemu imas originalna predavanja u vidu pdf-ova i generisana predavanja u podfolderima. Tvoj cilj je da prodjes iterativno kroz svako originalno i generisano predavanje i da vidis da li mozes da unapredis generisane slajdove. Pod unapredjivanjem mislim na to da:\n\n* ako se tekst na slajdu razlikuje od originalnog slajda da ga ispravis. Ali imaj u vidu da je u redu da sadrzaj nije od slova do slova isti. Bitno je samo da je tekst na generisanim slajdovima gramaticki korektan i da prenosi potpuno istu misao kao originalni slajd. Takodje, imaj u vidu da su neki generisani slajdovi podeljeni na dva dela jer nismo hteli da zatrpavamo slajdove\n* unapredi dijagrame ukoliko je moguce\n* i videces na nekim mestima da je dodat RTL kod iza nekog primera. Prodji kroz predavanja i za relevantne primere gde smatras da ima smisla dodati kako je nesto realizovano u RTL-u, dodaj RTL kod u postojecem stilu.\n\nZatim mi navedi sve promene koje si napravio a ja cu da pogledam i da kazem da li su u redu.\n\n[Odgovor na pitanje o obimu RTL primera, 2026-10-10:] \"Puna lista, ~18 primera\" — izabrani slajdovi: 01-s037; 02-s029, 02-s043; 03-s006, 03-s009, 03-s014, 03-s017, 03-s021; 05-s004, 05-s017, 05-s028, 05-s031, 05-s044; 06-s011, 06-s021, 06-s029; 07-s024, 07-s031 (plan odobren).\n",
+  "result_approval": false
+}

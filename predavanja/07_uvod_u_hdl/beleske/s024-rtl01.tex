@@ -1,0 +1,6 @@
+\BeleskeID{07-s024-rtl01}
+% element: 07-s024-rtl01:d04
+
+Par \texttt{entity} i \texttt{architecture} sa prethodnog slajda odgovara jednom modulu: interfejs (\texttt{input}/\texttt{output}) odgovara deklaraciji \texttt{PORT}, a telo modula arhitekturi. Ovde nema ključnih reči za tip signala kao u VHDL-u; tip \texttt{logic} pokriva i ulaze i izlaze.
+
+Oba izraza su konkurentne dodele, kao što su u VHDL arhitekturi \texttt{s <= ...} i \texttt{Cout <= ...}. Operatori \texttt{\^{}}, \texttt{\&} i \texttt{|} zamenjuju XOR, AND i OR. Testbench prolazi svih osam redova funkcionalne tabele i proverava jednakost \(x+y+C_{in}=2C_{out}+s\), što je isti dokaz koji za VHDL primer daje provera u \texttt{kodovi/provera\_logike.py}. Studentski testbench daje četiri pobude bez provere, za posmatranje talasnih oblika.

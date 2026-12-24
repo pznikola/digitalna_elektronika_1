@@ -1,0 +1,10 @@
+\BeleskeID{07-s031-rtl01}
+% element: 07-s031-rtl01:d04
+
+Prva realizacija je konkurentna dodela, pandan VHDL zapisu sa \texttt{WHEN ... ELSE} ili prvom procesu sa slajda. Uslovni operator \texttt{Sel ? x2 : x1} bira jednu od dve vrednosti.
+
+Druga realizacija ponavlja drugi VHDL zapis: prvo se dodeljuje podrazumevana vrednost \(x_1\), a zatim se, ako je \texttt{Sel} jedinica, prepisuje sa \(x_2\). Unutar \texttt{always\_comb} bloka dodele se izvršavaju redom, pa poslednja dodela određuje vrednost, kao i kod VHDL signalnih dodela u jednom procesu.
+
+Treća realizacija je potpun \texttt{if/else}: svaka grana dodeljuje izlaz, pa je opis kombinacioni. Za razliku od VHDL procesa sa prethodnog slajda, \texttt{always\_comb} ne traži ručno navedenu listu osetljivosti. To, međutim, ne sprečava zadržavanje stanja: bez grane \texttt{else} izlaz \texttt{f\_c} bi za \texttt{Sel = 0} zadržavao prethodnu vrednost, isto kao u trećem VHDL procesu, pa opis više ne bi bio kombinacioni. Alati za sintezu i statičku proveru koda mogu da prijave takav opis, ali simulator ne mora: Icarus Verilog ga izvršava bez ikakve poruke. Zato izlaz mora da dobije vrednost za svaku kombinaciju ulaza, bilo podrazumevanom vrednošću na početku, kao u drugoj realizaciji, bilo dodelom u svakoj grani, kao u trećoj.
+
+Testbench proverava svih osam kombinacija ulaza i jednakost sva tri izlaza.

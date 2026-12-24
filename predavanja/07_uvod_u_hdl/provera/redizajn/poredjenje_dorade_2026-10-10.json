@@ -1,0 +1,337 @@
+{
+ "date": "2026-10-10",
+ "archive": "build/redizajn/pre-dorada-2026-10-10",
+ "changed_ids": [
+  "07-s006",
+  "07-s023",
+  "07-s024-rtl01",
+  "07-s027",
+  "07-s028",
+  "07-s031",
+  "07-s031-rtl01"
+ ],
+ "unchanged": {
+  "07-s001": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s002": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s003": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s004": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s005": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s007": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s008": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s009": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s010": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s011": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s012": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s013": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s014": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s015": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s016": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s017": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s018": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s019": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s020": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s021": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s022": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "shared_sha256"
+   ]
+  },
+  "07-s024": {
+   "identical": [
+    "new_render_sha256",
+    "notes_render_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "slide_sources_sha256",
+    "shared_sha256"
+   ]
+  },
+  "07-s025": {
+   "identical": [
+    "new_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "notes_render_sha256",
+    "shared_sha256",
+    "mapping_sha256"
+   ]
+  },
+  "07-s026": {
+   "identical": [
+    "new_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "notes_render_sha256",
+    "shared_sha256",
+    "mapping_sha256"
+   ]
+  },
+  "07-s029": {
+   "identical": [
+    "new_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "notes_render_sha256",
+    "shared_sha256",
+    "mapping_sha256"
+   ]
+  },
+  "07-s030": {
+   "identical": [
+    "new_render_sha256",
+    "slide_sources_sha256",
+    "notes_sources_sha256",
+    "coverage_sha256"
+   ],
+   "different": [
+    "notes_render_sha256",
+    "shared_sha256",
+    "mapping_sha256"
+   ]
+  }
+ },
+ "problems": [
+  "07-s025: promenjen prikaz ['notes_render_sha256', 'shared_sha256', 'mapping_sha256']",
+  "07-s026: promenjen prikaz ['notes_render_sha256', 'shared_sha256', 'mapping_sha256']",
+  "07-s029: promenjen prikaz ['notes_render_sha256', 'shared_sha256', 'mapping_sha256']",
+  "07-s030: promenjen prikaz ['notes_render_sha256', 'shared_sha256', 'mapping_sha256']"
+ ]
+}

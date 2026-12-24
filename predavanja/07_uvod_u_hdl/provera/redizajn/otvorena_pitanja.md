@@ -1,5 +1,9 @@
 # Otvorena stručna pitanja — 07 Uvod u HDL
 
+**Ažurirano 2026-10-11:** deo pitanja 1 (CPLD/FPGA, s006) i pitanje 5 (s030) zatvoreni korisnikovom odlukom „leave it“: izvorni zapis ostaje; vidi [odluke.md](odluke.md). Nema otvorenih pitanja.
+
+**Ažurirano 2026-10-10:** pitanja 2, 3, 4 i 6 i deo pitanja 1 (pun naziv EEPROM) rešeni su odlukom agenta po korisnikovom ovlašćenju i primenjeni; vidi [odluke.md](odluke.md). Otvoreni ostaju deo pitanja 1 (razdvajanje CPLD/FPGA) i pitanje 5 (s030). Tekst ispod je izvorni zapis predloga.
+
 Status: **u_radu**, 2026-10-03. Sledeći predlozi **nisu primenjeni** na slajdove ni izvorne kodove. Početak 07 je odobren; stručne izmene nisu. Potrebno je izričito odobrenje po [PLAN_PREDAVANJA.md](../../../../PLAN_PREDAVANJA.md), odeljak 1.1 i korak 5. Beleške ne sadrže ove predloge ni zahteve za odobrenje.
 
 ## 1. s006 — klasifikacija komponenti i EEPROM

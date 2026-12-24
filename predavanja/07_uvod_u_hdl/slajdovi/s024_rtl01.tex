@@ -1,0 +1,24 @@
+\slajdid{07-s024-rtl01}
+\begin{frame}[label=07-s024-rtl01]{RTL: potpuni sabirač}
+\setlength{\parskip}{0pt}
+\input{kodovi/primeri_sv/stil.tex}
+\begin{columns}[T,onlytextwidth]
+\begin{column}{.55\textwidth}
+% element: 07-s024-rtl01:d01
+\lstinputlisting[style=DErtl,firstnumber=1]{kodovi/primeri_sv/07-s024/potpuni_sabirac.sv}
+\end{column}
+\begin{column}{.42\textwidth}
+\fontsize{10}{12}\selectfont
+\textbf{Isti potpuni sabirač u SystemVerilog-u}\par\vspace{2mm}
+VHDL \texttt{entity} + \texttt{architecture} odgovara jednom modulu: lista portova pa telo.\par\vspace{2mm}
+Dve konkurentne dodele (\texttt{assign}) su isto što i dva VHDL konkurentna izraza: redosled nije bitan, sve se „izvršava“ paralelno.
+\par\vspace{2mm}
+% element: 07-s024-rtl01:d02
+{\fontsize{9}{11}\selectfont
+Testbench:\par
+\href{https://github.com/pznikola/digitalna_elektronika_1/blob/main/predavanja/07_uvod_u_hdl/kodovi/primeri_sv/07-s024/tb_potpuni_sabirac.sv}{\texttt{tb\_potpuni\_\allowbreak{}sabirac.sv}}\par
+Testbench bez provere:\par
+\href{https://github.com/pznikola/digitalna_elektronika_1/blob/main/predavanja/07_uvod_u_hdl/kodovi/primeri_sv/07-s024/tb_potpuni_sabirac_bez_provere.sv}{\texttt{tb\_potpuni\_\allowbreak{}sabirac\_\allowbreak{}bez\_provere.sv}}\par}
+\end{column}
+\end{columns}
+\end{frame}

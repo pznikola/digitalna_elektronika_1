@@ -1,6 +1,6 @@
 ENTITY entity_name IS
   PORT ( [SIGNAL] signal_name {, signal_name} : [mode] type_name {;
-           SIGNAL] signal_name {, signal_name} : [mode] type_name } ) ;
+           [SIGNAL] signal_name {, signal_name} : [mode] type_name } ) ;
 END entity_name ;
 
 ARCHITECTURE architecture_name OF entity_name IS

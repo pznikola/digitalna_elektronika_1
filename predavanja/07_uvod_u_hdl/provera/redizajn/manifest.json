@@ -31,13 +31,15 @@
     "07-s022",
     "07-s023",
     "07-s024",
+    "07-s024-rtl01",
     "07-s025",
     "07-s026",
     "07-s027",
     "07-s028",
     "07-s029",
     "07-s030",
-    "07-s031"
+    "07-s031",
+    "07-s031-rtl01"
   ],
   "baseline_sha256": "3df9ccb56923e6b9c77bafc2a277be4d0484e836e522ef808fc86098fd62f92f",
   "created": "2026-10-02T21:25:06.997596+00:00",
@@ -139,6 +141,10 @@
       "path": "beleske/s024.tex",
       "title": "Jednobitni potpuni sabirač"
     },
+    "07-s024-rtl01": {
+      "path": "beleske/s024-rtl01.tex",
+      "title": "RTL: potpuni sabirač"
+    },
     "07-s025": {
       "path": "beleske/s025.tex",
       "title": "„Dodeljivanje vrednosti“"
@@ -166,6 +172,36 @@
     "07-s031": {
       "path": "beleske/s031.tex",
       "title": "MUX 2/1"
+    },
+    "07-s031-rtl01": {
+      "path": "beleske/s031-rtl01.tex",
+      "title": "RTL: MUX 2/1 u tri zapisa"
+    }
+  },
+  "approved_rtl": {
+    "approval_path": "provera/redizajn/odobrenje_rtl.json",
+    "approval_sha256": "30a5dd269d138a87677d7255583dd3394dc399c6f2ffeaf8d238a5e86e32df0d",
+    "additions": {
+      "07-s024": [
+        "slajdovi/s024_rtl01.tex"
+      ],
+      "07-s031": [
+        "slajdovi/s031_rtl01.tex"
+      ]
+    },
+    "examples": {
+      "07-s024": {
+        "module": "potpuni_sabirac",
+        "design": "potpuni_sabirac.sv",
+        "testbench": "tb_potpuni_sabirac",
+        "student_testbench": "tb_potpuni_sabirac_bez_provere"
+      },
+      "07-s031": {
+        "module": "mux_2_1",
+        "design": "mux_2_1.sv",
+        "testbench": "tb_mux_2_1",
+        "student_testbench": "tb_mux_2_1_bez_provere"
+      }
     }
   }
 }
